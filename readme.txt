@@ -67,6 +67,10 @@ Yes. This plugin only changes the logo and its link behavior. Other login-page s
 
 == Changelog ==
 
+= 1.0.1 =
+
+* Changed Author for consistency.
+
 = 1.0.0 =
 
 * Initial release.
