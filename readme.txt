@@ -1,5 +1,5 @@
 === Somethumb Login Identity ===
-Contributors: scottweiss, somethumb
+Contributors: somethumb
 Tags: login, logo, custom logo, site identity, branding
 Requires at least: 6.0
 Tested up to: 7.2

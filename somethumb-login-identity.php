@@ -1,8 +1,9 @@
 <?php
 /**
  * Plugin Name: Somethumb Login Identity
+ * Plugin URI: https://somethumb.com/
  * Description: Replaces the WordPress login logo with the custom logo selected under Site Identity.
- * Version: 1.0.2
+ * Version: 1.0.3
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Somethumb Web Design & Development
@@ -19,12 +20,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Plugin version.
  */
-define( 'SLI_VERSION', '1.0.2' );
+define( 'STCLI_VERSION', '1.0.3' );
 
 /**
  * Add custom-logo support when the active theme does not provide it.
  */
-function somethumb_login_identity_add_theme_support(): void {
+function stcli_add_theme_support(): void {
 	if ( current_theme_supports( 'custom-logo' ) ) {
 		return;
 	}
@@ -39,14 +40,14 @@ function somethumb_login_identity_add_theme_support(): void {
 }
 add_action(
 	'after_setup_theme',
-	'somethumb_login_identity_add_theme_support',
+	'stcli_add_theme_support',
 	99
 );
 
 /**
  * Restore Appearance > Customize when WordPress does not add it.
  */
-function somethumb_login_identity_add_customize_link(): void {
+function stcli_add_customize_link(): void {
 	global $submenu;
 
 	$appearance_menu = isset( $submenu['themes.php'] )
@@ -82,14 +83,14 @@ function somethumb_login_identity_add_customize_link(): void {
 }
 add_action(
 	'admin_menu',
-	'somethumb_login_identity_add_customize_link',
+	'stcli_add_customize_link',
 	100
 );
 
 /**
  * Enqueue the custom login-logo styles.
  */
-function somethumb_login_identity_enqueue_styles(): void {
+function stcli_enqueue_styles(): void {
 	if ( ! has_custom_logo() ) {
 		return;
 	}
@@ -145,7 +146,7 @@ function somethumb_login_identity_enqueue_styles(): void {
 }
 add_action(
 	'login_enqueue_scripts',
-	'somethumb_login_identity_enqueue_styles',
+	'stcli_enqueue_styles',
 	101
 );
 
@@ -154,12 +155,12 @@ add_action(
  *
  * @return string
  */
-function somethumb_login_identity_header_url(): string {
+function stcli_header_url(): string {
 	return home_url( '/' );
 }
 add_filter(
 	'login_headerurl',
-	'somethumb_login_identity_header_url'
+	'stcli_header_url'
 );
 
 /**
@@ -167,10 +168,10 @@ add_filter(
  *
  * @return string
  */
-function somethumb_login_identity_header_text(): string {
+function stcli_header_text(): string {
 	return get_bloginfo( 'name', 'display' );
 }
 add_filter(
 	'login_headertext',
-	'somethumb_login_identity_header_text'
+	'stcli_header_text'
 );
