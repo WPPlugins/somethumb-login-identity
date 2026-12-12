@@ -2,9 +2,9 @@
 Contributors: scottweiss, somethumb
 Tags: login, logo, custom logo, site identity, branding
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -66,6 +66,17 @@ Yes. This plugin only changes the logo and its link behavior. Other login-page s
 2. Somethumb Login Identity displaying a custom logo, shown with the separate Remember Admin Login Colors plugin using the Sunrise color scheme.
 
 == Changelog ==
+
+
+= 1.0.3 =
+* Renamed the plugin version constant to STCLI_VERSION and prefixed custom PHP functions with stcli_ to reduce the risk of naming conflicts.
+* Updated plugin version metadata; existing login logo behavior is unchanged.
+
+= 1.0.2 =
+
+* Added the `SLI_VERSION` constant for centralized plugin version management.
+* Retained WordPress-native inline stylesheet handling for the custom login logo.
+* Improved internal code consistency without changing existing plugin functionality.
 
 = 1.0.1 =
 
