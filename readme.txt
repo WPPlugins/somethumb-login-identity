@@ -2,9 +2,9 @@
 Contributors: somethumb
 Tags: login, logo, custom logo, site identity, branding
 Requires at least: 6.0
-Tested up to: 7.2
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -66,6 +66,9 @@ Yes. This plugin only changes the logo and its link behavior. Other login-page s
 2. Somethumb Login Identity displaying a custom logo, shown with the separate Remember Admin Login Colors plugin using the Sunrise color scheme.
 
 == Changelog ==
+
+= 1.0.4 =
+* Fixed login logos collapsing when the login container uses a flex layout.
 
 
 = 1.0.3 =

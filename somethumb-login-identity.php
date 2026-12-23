@@ -3,7 +3,7 @@
  * Plugin Name: Somethumb Login Identity
  * Plugin URI: https://somethumb.com/
  * Description: Replaces the WordPress login logo with the custom logo selected under Site Identity.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Somethumb Web Design & Development
@@ -123,7 +123,10 @@ function stcli_enqueue_styles(): void {
 		: '';
 
 	$css = sprintf(
-		'#login h1 a {
+		'#login h1 {
+				width: 100%%;
+			}
+		#login h1 a {
 			background-image: url("%1$s");
 			background-position: center;
 			background-repeat: no-repeat;
